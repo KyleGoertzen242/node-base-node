@@ -32,9 +32,9 @@ const NETWORK_SECRET = process.env.NETWORK_SECRET || "";
 
 // Allowed frontend origins
 const ALLOWED_ORIGINS = [
+  "https://kylegoertzen242.github.io",
   "https://kylegoertzen242.github.io/blockchain/",
-  "https://node-base.base44.app/",
-  "https://kylegoertzen242.github.io/page/"
+  "https://node-base.base44.app/"
 ];
 
 // Network limits
